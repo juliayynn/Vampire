@@ -1,0 +1,318 @@
+.card-subtitle{
+    color:#fbc78c;
+    font-family: 'Raleway', sans-serif;
+}
+
+
+
+label{
+    color:#fbc78c !important;
+    font-family: 'Raleway', sans-serif;
+}
+
+.text-body-secondary{
+    color:#fbc78c !important;
+    font-family: 'Raleway', sans-serif;
+}
+
+body{
+    background-color:#97bcaf;
+    color: #090a0b;
+}
+p{
+    font-family: 'Raleway', sans-serif;
+}
+.text{
+    background-color:#3a5b65;
+    font-family:Cattedrale, sans-serif;
+    color: #fbc78c;
+}
+body h2{
+    font-family:Cattedrale, sans-serif;
+    font-size: 20px;
+    color:#1d2e33 ;
+}
+/*navbar*/
+.phone{
+    background-color:#3a5b65;
+    font-family:Cattedrale, sans-serif;
+    color: #fbc78c;
+}
+
+.logo {
+    background-color:#3a5b65;
+ }
+ @font-face {
+    font-family:'Cattedrale';
+    src: url('fonts/Cattedrale.ttf');
+        
+}
+
+::selection {
+  background-color: #fbc78c;
+  color: black;
+}
+
+.nav-tabs{
+    border-color:#fbc78c;
+    
+    
+}
+.nav-tabs .nav-link{
+    border-color:transparent;
+    
+}
+.nav-tabs .nav-link:hover{
+    border-color:#fbc78c;
+}
+
+.nav-tabs .nav-link:active{
+    border-color:#fbc78c;
+}
+.nav-link{
+    color:#fbc78c;
+    
+}
+.nav-link:active{
+    color: #fff9f4;
+    
+}
+.nav-link:hover{
+    color:#fde3c6;
+}
+.navbar-nav{
+    border-color:#3a5b65 ;
+    --bs-nav-link-hover-color:#d5e4df;
+    --bs-nav-link-disabled-color:#fbc78c;
+    
+}
+
+.nav-item {
+font-family: Cattedrale, sans-serif;
+font-size: 17px;
+}
+
+.dropdown-menu{
+    background-color:#4e6b74;
+    --bs-dropdown-link-hover-bg: #fdddba;
+    
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: #fdddba;
+}
+
+.form-control {
+    background-color:#dee2e6 ;
+    border-color: #dee2e6;
+}
+
+.dropdown-item{
+    color:#fbc78c;
+}
+.dropdown-item a{
+    color:#fbc78c;
+    --bs-nav-link-hover-color: #c3d3d6;
+}
+.list-group-item{
+    background-color: #3a5b65;
+    border-color: #3a5b65;
+    color:#fbc78c;
+}
+.list-group p{
+    font-family: Cattedrale, sans-serif;
+}
+.nav-pills a {
+    color:#3a5b65 ;
+    font-family: Cattedrale, sans-serif;
+}
+.nav-pills a:visited {
+    color:#fbc78c ;
+    
+}
+.nav-pills .nav-link.active{
+    background-color:#3a5b65;
+    color:#fbc78c ;
+}
+.dropdown-menu{
+    --bs-dropdown-link-active-bg:#fbc78c;
+}
+
+/*логотипы из футера*/
+.fa-brands:hover {
+  
+  transform: scale(1.2);
+  transition: all 0.3s ease;
+}
+
+
+.col2 h1{
+    font-family: Cattedrale, sans-serif;
+    font-size:larger;
+    /*color:black;*/
+    padding-top: 20px;
+    text-align: left;
+}
+
+.col2{
+    font-family: 'Raleway', sans-serif;
+    text-align: left;
+}
+
+
+h2{
+    font-family: 'Raleway', sans-serif;
+    font-size:large;
+    text-align: center;
+    font-weight:bold;
+    
+}
+.cont {
+    background-color: #3a5b65;
+    color:#fbc78c;
+    font-family: Cattedrale, sans-serif;
+    
+    
+}
+.cont a{
+    background-color: #3a5b65;
+    color:#fbc78c;
+    font-family: Cattedrale, sans-serif;
+}
+
+/*карточки*/
+.card-body{
+    background-color:#3a5b65;
+    
+    
+}
+
+.card-title{
+    color:#fbc78c;
+    font-family: Cattedrale, sans-serif;
+    font-size: 19px;
+}
+.card-text{
+    color:#fbc78c;
+    font-family: 'Raleway', sans-serif;
+    height:80px;
+    
+    
+}
+.btn-warning {
+    background-color:#fbc78c ;
+    border-color: #ffb366;
+    color:black;
+}
+
+.btn-warning:hover{
+     background-color:#fdddba ;
+     
+}
+.btn-warning:active{
+     background-color:white ;
+     border-color: #ffb366;
+}
+.card{
+    border-color:#3a5b65;
+    border-width:2px;
+    border-radius:8px;
+    --bs-card-bg: #3a5b65;
+   
+}
+a:hover{
+    color: #fbc78f;
+}
+a {
+    color:#3a5b65 ;
+}
+.border-end {
+    border-right-color:#fbc78f  !important;
+}
+
+.film card-text{
+    
+    height:60px;
+}
+.pict img{
+    width:100%;
+}
+
+.table{
+    background-color:#3a5b65;
+    --bs-table-color:#fbc78c;
+    font-family: 'Raleway', sans-serif;
+    --bs-table-bg: #3a5b65;
+    --bs-table-border-color:#3a5b65;
+     width:auto;
+}
+.scrollspy-example-2 {
+    scroll-behavior: smooth;
+}
+
+
+
+@media (max-width: 767.98px) { 
+    
+    .cont{
+        height: fit-content;
+    }
+   .card-body{
+    background-color:#3a5b65 ;
+   }
+    .scrollnav{
+        display:none;
+    }
+    
+    .card-title{
+        color:#fbc78c;
+        font-family: Cattedrale, sans-serif;
+        font-size: 19px;
+    }
+    .card-text{
+        color:#fbc78c;
+        font-family: 'Raleway', sans-serif;
+        height:80px;
+        
+        
+    }
+    .card{
+        border-color:#3a5b65;
+        border-width:2px;
+        border-radius:8px;
+        
+    
+    }
+    .table{
+        font-size: small;
+    }
+    
+
+}
+
+@media (min-width: 768px) and (max-width: 992.98px) { 
+    .scrollnav{
+        display:none;
+    }
+    .table{
+        font-size:small;
+    }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) { 
+    .display-576{
+        display:none;
+    }
+    
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) { 
+    .display-576{
+        display:none;
+    }
+    
+}
+@media (min-width: 1400px) { 
+    .display-576{
+        display:none;
+    }
+    
+}
